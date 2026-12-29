@@ -29,9 +29,9 @@
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/eggjs/egg-cookies.git"
+    "url": "https://github.com/eggjs/cookies.git"
   },
-  "homepage": "https://github.com/eggjs/egg-cookies",
+  "homepage": "https://github.com/eggjs/cookies",
   "author": "fengmk2 <fengmk2@gmail.com> (https://github.com/fengmk2)",
   "license": "MIT",
   "scripts": {
@@ -40,5 +40,14 @@
     "cov": "egg-bin cov",
     "lint": "eslint lib benchmark test",
     "ci": "npm run lint && npm run cov"
+  },
+  "release": {
+    "branches": [
+      {
+        "name": "2.x",
+        "channel": "latest"
+      },
+      "master"
+    ]
   }
 }
