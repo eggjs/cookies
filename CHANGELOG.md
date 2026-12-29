@@ -1,5 +1,10 @@
 # Changelog
 
+## <small>2.10.2 (2026-12-29)</small>
+
+* ci: publish 2.x releases with trusted publishing (#60) ([98e531d](https://github.com/eggjs/cookies/commit/98e531d)), closes [#60](https://github.com/eggjs/cookies/issues/60)
+* fix: drop should-send-same-site-none (#59) ([2363557](https://github.com/eggjs/cookies/commit/2363557)), closes [#59](https://github.com/eggjs/cookies/issues/59)
+
 ## [2.10.1](https://github.com/eggjs/egg-cookies/compare/v2.10.0...v2.10.1) (2024-07-06)
 
 
